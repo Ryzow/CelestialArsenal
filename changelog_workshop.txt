@@ -1,0 +1,243 @@
+[h1]Update 0.4.5 - Celestial Reforging[/h1]
+[list]
+[*] [b]Celestial Boss Bar[/b]: new pixel-art boss health bar for every boss, including vanilla Terraria bosses. Color follows health, shows a damage trail and a boss name, and can be turned off in the client config.
+[*] [b]New Celestial Energy bar[/b] for melee/magic: ornate frame, five charge colors, a crystal that changes state, a flash at 100% and a gold Surge frame that shows the remaining Surge time.
+[*] Melee/magic fixes: no more doubled base crit, energy gain depends on the weapon type, and piercing waves and yoyos can no longer farm energy.
+[*] Redrawn sprites: mini-boss materials, Rimeguard Charm, Guardian Core, Husk Core, Starbound Gel and Crawler Shell.
+[/list]
+
+[h1]Update 0.4.4 - Melee/Magic Hybrid Class[/h1]
+[list]
+[*] [b]Celestial Energy[/b]: every melee/magic hit builds energy. At 100 the next hit releases a Celestial Burst and starts Celestial Surge (+12% damage, +15% attack speed, -25% mana cost for 6 seconds). A small bar above the player shows the charge.
+[*] [b]9 new hybrid weapons[/b], from Twilight Twinblades to the Astralite Phase Saber and Celestial Surgeblade, each with its own mechanic (alternating swings, combos, dash, echo bolts, Surge synergy).
+[*] [b]11 new hybrid accessories[/b] and the Stargazer's Tonic potion.
+[/list]
+
+[h1]Big Update 0.4.2 - Hardmode Dusk[/h1]
+Solarite, Auroracite and Umbralite move to Hardmode, every armor set gets class helmets, five monsters become mini bosses, and the Duskblade Knight arrives as a full Hardmode boss.
+
+[h2]Hardmode progression[/h2]
+[list]
+[*] [b]Solarite[/b]: appears when Hardmode begins. Pickaxe power 100.
+[*] [b]Auroracite[/b]: appears after the first mechanical boss. Pickaxe power 110.
+[*] [b]Umbralite[/b]: appears after all three mechanical bosses. Pickaxe power 150.
+[*] Bars are smelted at a Hellforge (Solarite) or an Adamantite/Titanium Forge (Auroracite, Umbralite). Gear is crafted at a Mythril/Orichalcum Anvil.
+[*] Umbralite gear now uses Souls of Night, Fright and Sight instead of pre-Hardmode comet drops.
+[*] Solarite mobs, Aurora Sprite and Frostlight Acolyte now spawn only in Hardmode, with much higher stats.
+[*] All Solarite, Auroracite and Umbralite weapons, armor, accessories, pickaxes and set bonuses are scaled up for Hardmode (for example Solarite Blade 19 to 49, Umbralite Reaper 40 to 96).
+[/list]
+
+[h2]28 new class helmets[/h2]
+[list]
+[*] Every set has Greathelm (melee), Spellhat (mage), Visor (ranger), Horned Mask (summoner) and Armet (melee/magic hybrid), each with its own shape and sprite.
+[*] Set bonuses and proc effects now follow the class of the helmet you wear.
+[*] Bodies and legs work for every class.
+[*] Comet helmets upgrade from the matching Starfall helmet. The Stargazer sells the Starfall helmets.
+[/list]
+
+[h2]Five Hardmode mini bosses, rebuilt[/h2]
+[list]
+[*] [b]Dawnstone Guardian[/b] (Early Hardmode, Dawnstone Idol), [b]Frostlight Sentinel[/b] and [b]Nova Wraith[/b] (after the first mech boss), [b]Starfall Archer[/b] (after two mech bosses), [b]Umbral Shade[/b] (after all three).
+[*] New modular sprites (separate body parts, like the Stellar Golem and Ascendant), six new attacks each (30 in total), four health stages and a death sequence.
+[*] Every attack is telegraphed and followed by a recovery window.
+[*] 15 new items: a material, a weapon and an accessory for each mini boss.
+[*] Individual Boss Checklist entries.
+[/list]
+
+[h2]New boss: Duskblade Knight[/h2]
+[list]
+[*] Rebuilt from scratch with a new modular sprite: 11 separate body parts animated independently.
+[*] Summon it at night with the [b]Duskblade Sigil[/b] after defeating all three mechanical bosses.
+[*] Dramatic entrance with the sky turning to dusk, a crash-landing, a roar and an on-screen title.
+[*] Two phases: Duskblade Awakening and Eclipse Ascension (dramatic transition at 50% health).
+[*] Attacks: Shadow Slash, Duskblade Dash, Eclipse Barrage and Voidfall Strike. Phase 2 adds Eclipse Rend and Void Collapse, and upgrades the others.
+[*] Every attack is telegraphed and followed by a recovery window. Boss bar with its own icon and a BossChecklist entry.
+[*] Drops: Treasure Bag, Umbralite Reaper, the new Duskblade Crest accessory, Umbralite Bars and Souls.
+[/list]
+
+[h2]New art[/h2]
+[list]
+[*] New sprites for Dawnstone, Moonsilver, Solarite, Auroracite and Umbralite armor and the five Solarite weapons.
+[*] 28 new helmet icons and equipped sprites.
+[/list]
+
+[h2]Also in 0.4.2[/h2]
+[list]
+[*] Relics for the Stellar Golem, Ascendant and Dawnstone Guardian.
+[*] Head icons for every mini boss, and early mobs that scale with world progress until the end of the game.
+[*] Redrawn sprites for the Starforge Anvil, materials, shields, mantles and more.
+[/list]
+
+[b]Note:[/b] this update was written without in-game testing. Please report bugs and balance issues in the comments.
+
+[h1]Version 0.2.4[/h1]
+The first boss, a new town NPC and boss drops.
+
+[h2]Added[/h2]
+[list]
+[*] [b]Stellar Golem[/b]: a pre-Hardmode boss with a modular, code-animated body. It has two phases, four attacks (Crystal Slam, Star Beam and, in phase 2, a Star Orb barrage) and a shatter animation on death. Summon it at night with the [b]Starforged Beacon[/b].
+[*] Boss drops: Treasure Bag, Aethelred's Greatblade, Stellar Core Staff, Stellar Chakram, Heart of the Golem, Stellar Core and the trophy.
+[*] [b]Stargazer[/b], a town NPC that sells Starfall gear and defends himself with stars.
+[/list]
+
+[h2]Changed[/h2]
+[list]
+[*] Comet Sword Awakened now also needs 6 Stellar Core.
+[*] Comet Boots show shoes on the character.
+[/list]
+
+[h1]Patch 0.2.3.1.1[/h1]
+Bug fixes and a bigger Celestite world generation.
+
+[h2]Fixed[/h2]
+[list]
+[*] The Celestite Wisp and Comet Husk sprites were cut off at the top.
+[*] The Comet Husk and Meteorite Crawler walked only to the right. They now chase the nearest player.
+[*] Celestite craters were too small and sometimes had no ore.
+[/list]
+
+[h2]Added[/h2]
+[list]
+[*] Celestite Wisps now have a teleport attack: one in four bolts is purple, and if it hits you, you are moved to an open spot near the Wisp (never inside blocks, in lava or underground).
+[*] Floating rings of Celestite ore in the sky.
+[*] Mob banners for all four new enemies.
+[*] The Celestite Bar can now be placed.
+[*] The /celestite command generates the ore again for testing.
+[/list]
+
+[h2]Changed[/h2]
+[list]
+[*] Bigger craters and veins with much more ore, and Celestite Wisps spawn more often.
+[/list]
+
+[h1]Version 0.2.3.2[/h1]
+First mobs, eight new items and rebuilt armor sprites.
+
+[h2]Added[/h2]
+[list]
+[*] [b]Four new enemies[/b] with animated sprites: Starbound Slime (night surface), Meteorite Crawler (Meteorite biome), Celestite Wisp (near Celestite ore, fires energy bolts) and Comet Husk (night surface after the Eye of Cthulhu).
+[*] [b]New materials[/b] dropped by them: Starbound Gel, Crawler Shell, Wisp Essence, Husk Core.
+[*] [b]Starfall Flail[/b] and [b]Celestite Scepter[/b]: new hybrid melee/magic weapons.
+[*] [b]Celestite Pickaxe[/b]: pickaxe power 60.
+[*] [b]Comet Boots[/b], [b]Starfall Mantle[/b] and [b]Meteor Shell Amulet[/b]: new accessories, all with bonus defense.
+[*] [b]Starlight Elixir[/b] potion and the [b]Starling Orb[/b] pet (a glowing star that follows you).
+[/list]
+
+[h2]Changed[/h2]
+[list]
+[*] Starfall Charm gives +2 defense and Comet Core gives +3 defense.
+[/list]
+
+[h2]Fixed[/h2]
+[list]
+[*] Armor sprites rebuilt from the real tModLoader templates (body sheet format and hoods).
+[/list]
+
+[h1]Version 0.2.3.1[/h1]
+New ore: Celestite.
+
+[h2]Added[/h2]
+[list]
+[*] [b]Celestite Ore[/b] (pickaxe power 55) and [b]Celestite Bar[/b] (5 ore per bar, smelted in a Furnace).
+[*] After the first evil boss (Eater of Worlds or Brain of Cthulhu) is defeated, a message appears and Celestite is generated: Star Craters on the surface and veins in the middle of the underground. Worlds where that boss is already defeated get the ore the next time they load.
+[*] [b]Celestite Yoyo[/b]: launches a homing star at nearby enemies while thrown.
+[/list]
+
+[h2]Changed[/h2]
+[list]
+[*] The Comet Sword and the whole Comet Set (Hood, Cuirass, Greaves, Core) now use Celestite Bars and are crafted at an Anvil at night.
+[/list]
+
+[h2]Fixed[/h2]
+[list]
+[*] Build error in Starfall Lance.
+[/list]
+
+[h1]Version 0.2.3[/h1]
+Special set bonuses, a better Comet Sword and a new upgrade path for the Comet Set.
+
+[h2]Added[/h2]
+[list]
+[*] [b]Starfall Set bonus[/b]: +4 defense, and every 5th melee/magic hit calls two falling stars onto the target.
+[*] [b]Comet Set bonus[/b]: +6 defense. Taking damage unleashes a [i]Meteor Burst[/i] and grants the new [i]Meteor Shell[/i] buff (+12 defense for 5 seconds). 10 second cooldown.
+[*] [b]Comet Rain[/b]: every third sword swing calls a rain of comets (3 for the Comet Sword, 5 for the Awakened form).
+[*] [b]Critical hit comets[/b]: critical hits from the sword swing call extra comets onto the target.
+[*] [b]Aftershock[/b]: the giant meteor drops 6 smaller comets around the crater after it explodes.
+[/list]
+
+[h2]Changed[/h2]
+[list]
+[*] Comet Hood, Cuirass, Greaves and Comet Core now need the matching Starfall item as an ingredient, plus Meteorite Bars.
+[*] Every comet now explodes in a small area on impact.
+[*] Set bonuses were reworked, and tooltips rewritten.
+[/list]
+
+[h1]Version 0.2.2[/h1]
+Pre-Hardmode armor tier, balance pass and armor animation fix.
+
+[h2]Added[/h2]
+[list]
+[*] [b]Comet Set[/b] (Hood, Cuirass, Greaves) made from Meteorite Bars. Set bonus: +6 defense and 5% less damage taken.
+[*] [b]Comet Core[/b] accessory: +7% damage, +4% crit, +40 max mana.
+[*] Support link on the mod page.
+[/list]
+
+[h2]Changed[/h2]
+[list]
+[*] Mana costs raised: 5 per star, 12 per comet, 100 for the giant meteor. Existing configs keep their saved values, so reset the config to see the new defaults.
+[*] Starfall Set bonus now gives +4 defense instead of reducing mana cost.
+[/list]
+
+[h2]Fixed[/h2]
+[list]
+[*] Armor sprites now follow the real walking and jumping animation frames.
+[/list]
+
+[h1]Version 0.2.1[/h1]
+Early game update.
+
+[h2]Added[/h2]
+[list]
+[*] [b]Starfall Blade[/b]: pre-boss sword, each swing releases a homing star.
+[*] [b]Starfall Lance[/b]: pre-boss spear, launches a homing star from the tip.
+[*] [b]Starfall Set[/b] (Hood, Cuirass, Greaves) with a set bonus: -15% mana cost and +5% melee/magic damage.
+[*] [b]Starfall Charm[/b] accessory: +6% melee/magic damage, +3% crit, +20 max mana.
+[*] New config option: mana per star.
+[*] Animated 4-frame sprites for the new weapons and the star projectile.
+[/list]
+
+[h2]Notes[/h2]
+[list]
+[*] Armor sprites are a first pass and will be improved. The Greaves have an approximate walk and jump animation, while the Hood and Cuirass use a single pose.
+[/list]
+
+[h1]Version 0.2[/h1]
+
+[h2]Added[/h2]
+[list]
+[*] [b]Mana cost[/b]: each comet uses 6 mana, the giant meteor uses 60 mana (both configurable). Mana reduction is respected and mana potions are not drunk automatically.
+[*] Without enough mana you can still swing the sword, only the comets do not fall.
+[*] [b]Giant meteor cooldown[/b]: 8 seconds by default, shown as the [i]Comet Recharge[/i] buff with a countdown.
+[*] [b]Server config[/b]: mana per comet, mana per giant meteor, cooldown seconds.
+[*] [b]Client config[/b]: screen shake on/off and a screen shake intensity slider.
+[*] Tooltips now show mana cost and cooldown.
+[*] Config options now have readable names and descriptions.
+[/list]
+
+[h2]Changed[/h2]
+[list]
+[*] All screen shake now goes through one system that follows the client config, including the giant meteor explosion, charge release and small comet impacts.
+[*] Shake still fades with distance, and nothing is created when the toggle is off or intensity is 0.
+[*] The Awakened sword cannot start charging during cooldown or without enough mana.
+[*] If mana runs out during a charge, the meteor fizzles.
+[/list]
+
+[h2]Fixed[/h2]
+[list]
+[*] Compile error caused by the mod class having the same name as the mod namespace.
+[/list]
+
+[h1]Version 0.1[/h1]
+[list]
+[*] Initial release: Comet Sword, Comet Sword Awakened (Hardmode upgrade), hybrid melee/magic damage, glowmask, animated comets and the right click giant meteor.
+[/list]

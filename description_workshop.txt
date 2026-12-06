@@ -1,0 +1,123 @@
+[h1]Celestial Arsenal[/h1]
+A cosmic sword that is both melee and magic. Swing it to call comets down from the sky, then upgrade it in Hardmode to charge a giant meteor with a right click.
+
+The mod has grown far beyond one sword: seven armor sets with class helmets, Hardmode ores, five mini bosses and a Hardmode boss. See [b]Big Update 0.4.2[/b] below.
+
+[h2]Features[/h2]
+[list]
+[*] [b]Starfall Blade and Starfall Lance[/b]: pre-boss weapons that release homing stars.
+[*] [b]Starfall Set and Starfall Charm[/b]: early game armor and accessory for the melee/magic hybrid class.
+[*] [b]Celestite[/b]: a new ore that appears after the first evil boss (Eater of Worlds or Brain of Cthulhu) falls. Large Star Craters on the surface, veins underground and small floating rings of ore in the sky. Needs a pickaxe power of 55.
+[*] [b]Comet Set and Comet Core[/b]: pre-Hardmode armor and accessory made from Celestite and Meteorite, with a unique set bonus. Upgrade your Starfall gear into it.
+[*] [b]Celestite Yoyo[/b]: a hybrid yoyo that launches homing stars at nearby enemies.
+[*] [b]Starfall Flail, Celestite Scepter and Celestite Pickaxe[/b]: more hybrid melee/magic gear for the pre-Hardmode path.
+[*] [b]Comet Boots, Starfall Mantle and Meteor Shell Amulet[/b]: accessories that give defense as well as special effects.
+[*] [b]Starlight Elixir and the Starling Orb pet[/b].
+[*] [b]Stellar Golem[/b]: a pre-Hardmode boss with a modular, code-animated body, two phases and its own drops. Summon it at night with the Starforged Beacon.
+[*] [b]Stargazer[/b]: a town NPC who sells Starfall gear.
+[*] [b]Mob banners[/b] for every enemy, and a placeable Celestite Bar.
+[*] [b]Four animated enemies[/b]: Starbound Slime, Meteorite Crawler, Celestite Wisp and Comet Husk, with their own drops.
+[*] [b]Comet Sword[/b]: a pre-Hardmode sword. Each swing calls a fiery comet down toward your cursor.
+[*] [b]Comet Sword Awakened[/b]: the Hardmode upgrade. Two comets per swing, plus a charge attack.
+[*] [b]Giant meteor[/b]: hold right click to charge, and the meteor falls on its own once fully charged. It explodes in a large area and sets enemies on fire.
+[*] [b]Melee/magic hybrid damage[/b]: benefits from both melee and magic bonuses, such as emblems, armor and buffs.
+[*] [b]Celestial Energy[/b]: melee/magic hits charge an ornate energy bar. A full bar unleashes a Celestial Burst and the Celestial Surge buff. 9 hybrid weapons and 11 hybrid accessories build on it.
+[*] [b]Celestial Boss Bar[/b]: a pixel-art boss health bar used for every boss, vanilla ones included.
+[*] [b]Mana and cooldown[/b]: comets cost a little mana, the giant meteor costs more and has a cooldown shown as a buff.
+[*] [b]Glowing sprites[/b]: the fiery and crystal parts of the blade stay bright in the dark.
+[*] [b]Screen shake[/b] on explosions, which can be turned off in the client config.
+[/list]
+
+[h2]Big Update 0.4.2 - Hardmode Dusk[/h2]
+[list]
+[*] [b]Hardmode ores[/b]: Solarite appears when Hardmode begins, Auroracite after the first mechanical boss, and Umbralite after all three. Each has stronger weapons, armor, accessories, pickaxes and set bonuses, and its monsters spawn only in Hardmode.
+[*] [b]Class helmets[/b]: every armor set (Dawnstone, Moonsilver, Starfall, Comet, Solarite, Auroracite, Umbralite) has five helmets: Greathelm (melee), Spellhat (mage), Visor (ranger), Horned Mask (summoner) and Armet (melee/magic hybrid). Each has its own shape, and set bonuses follow the helmet you wear.
+[*] [b]Five Hardmode mini bosses[/b]: Dawnstone Guardian, Frostlight Sentinel, Nova Wraith, Starfall Archer and Umbral Shade, each with a modular multi-part sprite, six unique attacks, four health stages and its own drops.
+[*] [b]Duskblade Knight[/b]: a Hardmode boss after all mechanical bosses. Use a Duskblade Sigil at night. Dramatic entrance, two phases, six telegraphed attacks, a fully modular sprite, and the new Duskblade Crest accessory.
+[*] New art for the Dawnstone, Moonsilver, Solarite, Auroracite and Umbralite armor and the Solarite weapons.
+[/list]
+
+[h2]Set bonuses[/h2]
+[list]
+[*] [b]Starfall Set[/b]: +4 defense. Every 5th melee/magic hit calls two falling stars onto the target.
+[*] [b]Comet Set[/b]: +6 defense. Taking damage unleashes a Meteor Burst and grants Meteor Shell (+12 defense for 5 seconds), with a 10 second cooldown.
+[/list]
+
+[h2]Sword combat[/h2]
+[list]
+[*] Comets explode in an area on impact.
+[*] Every third swing calls a Comet Rain, and critical hits call extra comets onto the target.
+[*] The giant meteor leaves an aftershock of falling comets.
+[/list]
+
+[h2]Recipes[/h2]
+[b]Starfall Blade / Starfall Lance[/b]
+[list]
+[*] 10 Gold or Platinum Bar
+[*] 8 Fallen Star
+[*] Crafted at an Anvil
+[/list]
+
+[b]Comet armor and Comet Core[/b]
+[list]
+[*] The matching Starfall piece (Hood, Cuirass, Greaves or Charm) plus Celestite Bars and Meteorite Bars
+[*] Crafted at an Anvil, at night
+[/list]
+
+[b]Celestite[/b]
+[list]
+[*] 5 Celestite Ore smelted into 1 Celestite Bar in a Furnace
+[*] Celestite Yoyo: 12 Celestite Bar and 8 Fallen Star at an Anvil
+[/list]
+
+[b]Starfall armor and charm[/b]
+[list]
+[*] Gold or Platinum Bars and Fallen Stars, crafted at an Anvil (the Charm also needs 1 Chain)
+[/list]
+
+[b]Comet Sword[/b]
+[list]
+[*] 8 Celestite Bar
+[*] 8 Meteorite Bar
+[*] 8 Fallen Star
+[*] Crafted at an Anvil, at night
+[/list]
+
+[b]Comet Sword Awakened[/b]
+[list]
+[*] 1 Comet Sword
+[*] 12 Soul of Light
+[*] 2 Unicorn Horn
+[*] Crafted at a Mythril or Orichalcum Anvil (Hardmode)
+[/list]
+
+[h2]How to use[/h2]
+[list]
+[*] [b]Left click[/b]: swing the sword and call comets from the sky.
+[*] [b]Right click (hold)[/b]: raise the sword and charge. Releasing early cancels the charge. Awakened form only.
+[/list]
+
+[h2]Configuration[/h2]
+[b]Server config[/b] (Settings, Mod Configuration)
+[list]
+[*] Charge time
+[*] Giant meteor damage multiplier
+[*] Giant meteor explosion size
+[*] Mana cost per comet and per giant meteor
+[*] Giant meteor cooldown
+[/list]
+[b]Client config[/b]
+[list]
+[*] Screen shake on or off
+[*] Screen shake intensity
+[/list]
+
+[h2]Notes[/h2]
+[list]
+[*] Existing worlds keep any Solarite, Auroracite or Umbralite veins that were already generated, but mining them now needs a stronger pickaxe.
+[*] Balance changes are ongoing.
+[*] Bug reports and balance feedback are welcome in the comments.
+[/list]
+
+[h2]Support[/h2]
+If you enjoy the mod, you can support its development here: [url=https://saweria.co/ryrenn]https://saweria.co/ryrenn[/url]

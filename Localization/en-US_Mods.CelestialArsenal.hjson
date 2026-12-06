@@ -1,0 +1,1884 @@
+Dialogue: {
+	Stargazer: {
+		StandardDialogue1: The stars have been restless lately. Something has fallen close by.
+		StandardDialogue2: Look up! Every night the sky tells a different story.
+		StandardDialogue3: I can sell you gear made from fallen starlight, if you can carry it.
+		StandardDialogue4: Careful out there. The things that glow in the dark are not always friendly.
+		CelestiteDialogue: That blue crystal in the ground came from the stars. Treat it with respect, and it will treat you well.
+		EyeDialogue: You defeated that great eye? Then you can survive out here. Come, let me show you what the stars left behind.
+		StarfallNightDialogue: Do you see them? The whole sky is falling tonight. Gather what you can!
+	}
+}
+
+NPCs: {
+	SolarScarab.DisplayName: Solar Scarab
+	AshenHound.DisplayName: Ashen Hound
+	SunflareWisp.DisplayName: Sunflare Wisp
+	StarMoth.DisplayName: Star Moth
+	SunbakedSlime.DisplayName: Sunbaked Slime
+	StellarGolem.DisplayName: Stellar Golem
+	StellarGolemAscendant.DisplayName: Stellar Golem: Ascendant
+
+	Stargazer: {
+		DisplayName: Stargazer
+
+		TownNPCMood: {
+			Princess_LovesNPC: I like {NPCName}.
+			LikeNPC_Princess: I like {NPCName}.
+			DislikeNPC: I dislike {NPCName}.
+			LikeNPC: I like {NPCName}.
+			LoveNPC: I love {NPCName}.
+			DislikeBiome: I dislike {BiomeName}.
+			LikeBiome: I like {BiomeName}.
+			HateCrowded: I hate how crowded I am.
+			DislikeCrowded: I dislike how crowded I am.
+			LoveSpace: I love having so much space.
+			FarFromHome: I am too far from home.
+			NoHome: I hate not having a home.
+			Content: I am content.
+		}
+	}
+
+	StarboundSlime.DisplayName: Starbound Slime
+	MeteoriteCrawler.DisplayName: Meteorite Crawler
+	CelestiteWisp.DisplayName: Celestite Wisp
+	CometHusk.DisplayName: Comet Husk
+	Dawnling.DisplayName: Dawnling
+	Moonstalker.DisplayName: Moonstalker
+	FrostlightSentinel.DisplayName: Frostlight Sentinel
+	AuroraDrifter.DisplayName: Aurora Drifter
+	CometboundRavager.DisplayName: Cometbound Ravager
+	StarfallArcher.DisplayName: Starfall Archer
+	UmbralShade.DisplayName: Umbral Shade
+	DuskbladeKnight.DisplayName: Duskblade Knight
+	AstralWarden.DisplayName: Astral Warden
+	NovaWraith.DisplayName: Nova Wraith
+	Dawnmote.DisplayName: Dawnmote
+	MoonfangProwler.DisplayName: Moonfang Prowler
+	AuroraSprite.DisplayName: Aurora Sprite
+	FrostlightAcolyte.DisplayName: Frostlight Acolyte
+	DawnstoneGuardian.DisplayName: Dawnstone Guardian
+}
+
+Tiles: {
+	SolariteBarTile.MapEntry: Solarite Bar
+	SolariteOreTile.MapEntry: Solarite
+	CelestiteBarTile.MapEntry: Celestite Bar
+	CelestiteOreTile.MapEntry: Celestite
+	DawnstoneOreTile.MapEntry: Dawnstone
+	DawnstoneBarTile.MapEntry: Dawnstone Bar
+	MoonsilverOreTile.MapEntry: Moonsilver
+	MoonsilverBarTile.MapEntry: Moonsilver Bar
+	StarforgeAnvilTile.MapEntry: Starforge Anvil
+	AuroraciteOreTile.MapEntry: Auroracite
+	AuroraciteBarTile.MapEntry: Auroracite Bar
+	UmbraliteOreTile.MapEntry: Umbralite
+	UmbraliteBarTile.MapEntry: Umbralite Bar
+	AstraliteOreTile.MapEntry: Astralite
+	AstraliteBarTile.MapEntry: Astralite Bar
+}
+
+Items: {
+	SolariteOre: {
+		DisplayName: Solarite Ore
+		Tooltip: Warm crystal, still hot from the sun
+	}
+
+	SolariteBar: {
+		DisplayName: Solarite Bar
+		Tooltip: ""
+	}
+
+	ScarabCarapace: {
+		DisplayName: Scarab Carapace
+		Tooltip: Hard shell of a sun-baked beetle
+	}
+
+	HoundFang: {
+		DisplayName: Hound Fang
+		Tooltip: Still warm to the touch
+	}
+
+	FlareEssence: {
+		DisplayName: Flare Essence
+		Tooltip: A trapped spark of sunlight
+	}
+
+	MothScale: {
+		DisplayName: Moth Scale
+		Tooltip: Dust that glitters like stars
+	}
+
+	SunGel: {
+		DisplayName: Sun Gel
+		Tooltip: Warm and sticky
+	}
+
+	RadiantAlloy: {
+		DisplayName: Radiant Alloy
+		Tooltip: Solarite refined with flare essence
+	}
+
+	SolaritePickaxe: {
+		DisplayName: Solarite Pickaxe
+		Tooltip: ""
+	}
+
+	SolariteHamaxe: {
+		DisplayName: Solarite Hamaxe
+		Tooltip: ""
+	}
+
+	SolariteHelmet: {
+		DisplayName: Solarite Helmet
+		Tooltip:
+			'''
+			Increases melee critical strike chance by 8%
+			Emits a warm light
+			'''
+	}
+
+	SolariteBreastplate: {
+		DisplayName: Solarite Breastplate
+		Tooltip: Increases all damage by 9%
+	}
+
+	SolariteLeggings: {
+		DisplayName: Solarite Leggings
+		Tooltip: Increases movement speed by 18%
+	}
+
+	SolariteBlade: {
+		DisplayName: Solarite Blade
+		Tooltip:
+			'''
+			Releases a piercing wave of sunfire
+			Sets enemies on fire
+			'''
+	}
+
+	Fangedge: {
+		DisplayName: Fangedge
+		Tooltip:
+			'''
+			Causes bleeding
+			Critical hits restore 3 life
+			'''
+	}
+
+	SunflareStaff: {
+		DisplayName: Sunflare Staff
+		Tooltip: Shoots a sunflare that bursts into 4 homing sparks
+	}
+
+	EmberTome: {
+		DisplayName: Ember Tome
+		Tooltip: Casts three small homing sunflares
+	}
+
+	MothwingBow: {
+		DisplayName: Mothwing Bow
+		Tooltip:
+			'''
+			Fires an extra arrow
+			Every 4th shot releases a homing sunspark
+			'''
+	}
+
+	SolarEmblem: {
+		DisplayName: Solar Emblem
+		Tooltip:
+			'''
+			Increases damage by 12%
+			Increases critical strike chance by 3%
+			All attacks set enemies on fire
+			'''
+	}
+
+	EmberScroll: {
+		DisplayName: Ember Scroll
+		Tooltip:
+			'''
+			Increases maximum mana by 60
+			Increases magic critical strike chance by 8%
+			Reduces mana usage by 11%
+			Magic hits restore mana
+			'''
+	}
+
+	FangCharm: {
+		DisplayName: Fang Charm
+		Tooltip:
+			'''
+			Increases melee speed by 14%
+			Increases melee critical strike chance by 6%
+			Melee critical hits restore 8 life
+			'''
+	}
+
+	CarapaceBand: {
+		DisplayName: Carapace Band
+		Tooltip:
+			'''
+			Increases defense by 5
+			Reduces damage taken by 9%
+			Reflects damage back to attackers
+			'''
+	}
+
+	StarmothWings: {
+		DisplayName: Starmoth Wings
+		Tooltip:
+			'''
+			Allows flight for a short time
+			Leaves a trail of stardust
+			'''
+	}
+
+	SunbrewPotion: {
+		DisplayName: Sunbrew Potion
+		Tooltip: Surrounds you with flames
+	}
+
+	AscendantSigil: {
+		DisplayName: Ascendant Sigil
+		Tooltip:
+			'''
+			Summons Stellar Golem: Ascendant
+			Can only be used after Moon Lord has been defeated
+			Works day or night
+			'''
+	}
+
+	StarforgedBeacon: {
+		DisplayName: Starforged Beacon
+		Tooltip:
+			'''
+			Summons the Stellar Golem
+			Can only be used at night
+			'''
+	}
+
+	StellarTreasureBag: {
+		DisplayName: Treasure Bag (Stellar Golem)
+		Tooltip: ""
+	}
+
+	StellarGolemTrophy: {
+		DisplayName: Stellar Golem Trophy
+		Tooltip: ""
+	}
+
+	AethelredGreatblade: {
+		DisplayName: Aethelred's Greatblade
+		Tooltip:
+			'''
+			Benefits from both melee and magic bonuses
+			Hits build Celestial Energy
+			Each swing releases two homing crystal shards
+			'''
+	}
+
+	StellarCoreStaff: {
+		DisplayName: Stellar Core Staff
+		Tooltip:
+			'''
+			Benefits from both melee and magic bonuses
+			Hits build Celestial Energy
+			Fires a core orb that bursts into six homing stars
+			'''
+	}
+
+	StellarChakram: {
+		DisplayName: Stellar Chakram
+		Tooltip:
+			'''
+			Benefits from both melee and magic bonuses
+			Hits build Celestial Energy
+			Hits release a homing star
+			'''
+	}
+
+	HeartOfTheGolem: {
+		DisplayName: Heart of the Golem
+		Tooltip:
+			'''
+			Increases melee/magic damage by 8%
+			Increases melee/magic critical strike chance by 4%
+			Increases maximum mana by 40
+			'''
+	}
+
+	StellarCore: {
+		DisplayName: Stellar Core
+		Tooltip: A faceted gem that still hums with starlight
+	}
+
+	StarboundSlimeBanner: {
+		DisplayName: Starbound Slime Banner
+		Tooltip: ""
+	}
+
+	MeteoriteCrawlerBanner: {
+		DisplayName: Meteorite Crawler Banner
+		Tooltip: ""
+	}
+
+	CelestiteWispBanner: {
+		DisplayName: Celestite Wisp Banner
+		Tooltip: ""
+	}
+
+	CometHuskBanner: {
+		DisplayName: Comet Husk Banner
+		Tooltip: ""
+	}
+
+	StarfallFlail: {
+		DisplayName: Starfall Flail
+		Tooltip:
+			'''
+			Benefits from both melee and magic bonuses
+			Hits build Celestial Energy
+			Hits release a homing star
+			'''
+	}
+
+	CelestiteScepter: {
+		DisplayName: Celestite Scepter
+		Tooltip:
+			'''
+			Benefits from both melee and magic bonuses
+			Hits build Celestial Energy
+			Fires three homing crystal shards
+			'''
+	}
+
+	CelestitePickaxe: {
+		DisplayName: Celestite Pickaxe
+		Tooltip: Its crystal head glimmers when swung
+	}
+
+	CometBoots: {
+		DisplayName: Comet Boots
+		Tooltip:
+			'''
+			Increases movement speed
+			Leaves a trail of comet fire while running fast
+			'''
+	}
+
+	StarfallMantle: {
+		DisplayName: Starfall Mantle
+		Tooltip:
+			'''
+			Increases maximum mana by 20
+			Taking damage releases a ring of eight homing stars (8 second cooldown)
+			'''
+	}
+
+	MeteorShellAmulet: {
+		DisplayName: Meteor Shell Amulet
+		Tooltip:
+			'''
+			Strengthens the Comet Set bonus
+			Meteor Burst is ready again after 6 seconds and Meteor Shell lasts 8 seconds
+			'''
+	}
+
+	StarlightElixir: {
+		DisplayName: Starlight Elixir
+		Tooltip:
+			'''
+			Increases melee/magic damage by 10%
+			Increases defense by 4 and mana regeneration
+			'''
+	}
+
+	StarlingOrb: {
+		DisplayName: Starling Orb
+		Tooltip: Summons a tiny star that lights your way
+	}
+
+	StarboundGel: {
+		DisplayName: Starbound Gel
+		Tooltip: A drop of condensed starlight
+	}
+
+	CrawlerShell: {
+		DisplayName: Crawler Shell
+		Tooltip: A scorched piece of meteor rock
+	}
+
+	WispEssence: {
+		DisplayName: Wisp Essence
+		Tooltip: Swirling energy from a Celestite Wisp
+	}
+
+	HuskCore: {
+		DisplayName: Husk Core
+		Tooltip: A cold stone core burning with blue flame
+	}
+
+	CelestiteOre: {
+		DisplayName: Celestite Ore
+		Tooltip: Crystals that fell from the stars
+	}
+
+	CelestiteBar: {
+		DisplayName: Celestite Bar
+		Tooltip: Cold starlight is trapped inside
+	}
+
+	CelestiteYoyo: {
+		DisplayName: Celestite Yoyo
+		Tooltip:
+			'''
+			Benefits from both melee and magic bonuses
+			Hits build Celestial Energy
+			Launches a homing star at nearby enemies while thrown
+			'''
+	}
+
+	CometHood: {
+		DisplayName: Comet Hood
+		Tooltip:
+			'''
+			Increases melee/magic damage by 6%
+			Increases maximum mana by 40
+			'''
+	}
+
+	CometCuirass: {
+		DisplayName: Comet Cuirass
+		Tooltip: Increases critical strike chance by 5%
+	}
+
+	CometGreaves: {
+		DisplayName: Comet Greaves
+		Tooltip: Increases movement speed by 7%
+	}
+
+	CometCore: {
+		DisplayName: Comet Core
+		Tooltip:
+			'''
+			Increases melee/magic damage by 7%
+			Increases melee/magic critical strike chance by 4%
+			Increases maximum mana by 40
+			'''
+	}
+
+	StarfallBlade: {
+		DisplayName: Starfall Blade
+		Tooltip:
+			'''
+			Benefits from both melee and magic bonuses
+			Hits build Celestial Energy
+			Swinging releases a homing star
+			'''
+	}
+
+	StarfallLance: {
+		DisplayName: Starfall Lance
+		Tooltip:
+			'''
+			Benefits from both melee and magic bonuses
+			Hits build Celestial Energy
+			Launches a homing star from the tip when thrust
+			'''
+	}
+
+	StarfallHood: {
+		DisplayName: Starfall Hood
+		Tooltip:
+			'''
+			Increases melee/magic damage by 4%
+			Increases maximum mana by 20
+			'''
+	}
+
+	StarfallCuirass: {
+		DisplayName: Starfall Cuirass
+		Tooltip: Increases critical strike chance by 4%
+	}
+
+	StarfallGreaves: {
+		DisplayName: Starfall Greaves
+		Tooltip: Increases movement speed by 5%
+	}
+
+	StarfallCharm: {
+		DisplayName: Starfall Charm
+		Tooltip:
+			'''
+			Increases melee/magic damage by 6%
+			Increases melee/magic critical strike chance by 3%
+			Increases maximum mana by 20
+			'''
+	}
+
+	CometSword: {
+		DisplayName: Comet Sword
+		Tooltip:
+			'''
+			Benefits from both melee and magic bonuses
+			Hits build Celestial Energy
+			Calls down a comet that explodes on impact
+			Every third swing calls a Comet Rain of three comets
+			Critical hits call an extra comet onto the target
+			Can be upgraded in Hardmode with 12 Soul of Light, 2 Unicorn Horn and 6 Stellar Core
+			'''
+	}
+
+	CometSwordPhase2: {
+		DisplayName: Comet Sword Awakened
+		Tooltip:
+			'''
+			Benefits from both melee and magic bonuses
+			Hits build Celestial Energy
+			Calls down two comets that explode on impact
+			Every third swing calls a Comet Rain of five comets
+			Critical hits call two extra comets onto the target
+			Hold right click to charge a giant meteor
+			The giant meteor leaves an aftershock of falling comets
+			'''
+	}
+
+	AscendantStarCore: {
+		DisplayName: Ascendant Star Core
+		Tooltip: The crystallized heart of the Stellar Golem's true form
+	}
+
+	FragmentsOfEternity: {
+		DisplayName: Fragments of Eternity
+		Tooltip: Shards of a star that refused to fade
+	}
+
+	AscendantTreasureBag: {
+		DisplayName: Treasure Bag (Stellar Golem: Ascendant)
+		Tooltip: ""
+	}
+
+	AstralVerdict: {
+		DisplayName: Astral Verdict
+		Tooltip:
+			'''
+			Every swing releases a celestial energy slash
+			Every third swing releases a fan of three slashes
+			'''
+	}
+
+	AscendantMantle: {
+		DisplayName: Ascendant Mantle
+		Tooltip:
+			'''
+			Increases running speed, acceleration and jump height
+			Leaves a trail of crystalline particles when moving fast
+			'''
+	}
+
+	DawnstoneOre: {
+		DisplayName: Dawnstone Ore
+		Tooltip: Warm stone that glows like sunrise
+	}
+
+	DawnstoneBar: {
+		DisplayName: Dawnstone Bar
+		Tooltip: Still warm, as if it holds the first light of day
+	}
+
+	MoonsilverOre: {
+		DisplayName: Moonsilver Ore
+		Tooltip: Pale silver that drank the moonlight
+	}
+
+	MoonsilverBar: {
+		DisplayName: Moonsilver Bar
+		Tooltip: A cool bar that shimmers like the night sky
+	}
+
+	AuroraciteOre: {
+		DisplayName: Auroracite Ore
+		Tooltip: Crystals that ripple with northern lights
+	}
+
+	AuroraciteBar: {
+		DisplayName: Auroracite Bar
+		Tooltip: Green and blue light dances inside the bar
+	}
+
+	UmbraliteOre: {
+		DisplayName: Umbralite Ore
+		Tooltip: Ore from the dark side of the stars
+	}
+
+	UmbraliteBar: {
+		DisplayName: Umbralite Bar
+		Tooltip: It swallows light instead of reflecting it
+	}
+
+	AstraliteOre: {
+		DisplayName: Astralite Ore
+		Tooltip: A shard of a star that refused to fall
+	}
+
+	AstraliteBar: {
+		DisplayName: Astralite Bar
+		Tooltip: A tiny star burns quietly inside
+	}
+
+	DawnstonePickaxe: {
+		DisplayName: Dawnstone Pickaxe
+		Tooltip: Warm to the touch, like the morning sun
+	}
+
+	MoonsilverPickaxe: {
+		DisplayName: Moonsilver Pickaxe
+		Tooltip: Cool light runs along its edge
+	}
+
+	AuroracitePickaxe: {
+		DisplayName: Auroracite Pickaxe
+		Tooltip: Ribbons of green light curl around the head
+	}
+
+	UmbralitePickaxe: {
+		DisplayName: Umbralite Pickaxe
+		Tooltip: It seems to pull the light out of the tunnel
+	}
+
+	AstralitePickaxe: {
+		DisplayName: Astralite Pickaxe
+		Tooltip: Mines as if it were pulling stars from the rock
+	}
+
+	DawnstoneBlade: {
+		DisplayName: Dawnstone Blade
+		Tooltip:
+			'''
+			Benefits from both melee and magic bonuses
+			Hits build Celestial Energy
+			Each swing releases a small bolt of dawn light
+			'''
+	}
+
+	DawnstoneBow: {
+		DisplayName: Dawnstone Bow
+		Tooltip: Converts Wooden Arrows into Flaming Arrows
+	}
+
+	MoonsilverStaff: {
+		DisplayName: Moonsilver Staff
+		Tooltip:
+			'''
+			Benefits from both melee and magic bonuses
+			Hits build Celestial Energy
+			Fires a moon bolt that homes in on enemies
+			'''
+	}
+
+	AuroraciteSabre: {
+		DisplayName: Auroracite Sabre
+		Tooltip:
+			'''
+			Benefits from both melee and magic bonuses
+			Hits build Celestial Energy
+			Each swing releases an aurora wave that pierces up to 2 enemies
+			'''
+	}
+
+	UmbraliteReaper: {
+		DisplayName: Umbralite Reaper
+		Tooltip:
+			'''
+			Benefits from both melee and magic bonuses
+			Hits build Celestial Energy
+			Inflicts Shadowflame
+			Critical hits release two homing umbral bolts
+			'''
+	}
+
+	AstraliteGreatsword: {
+		DisplayName: Astralite Greatsword
+		Tooltip:
+			'''
+			Benefits from both melee and magic bonuses
+			Hits build Celestial Energy
+			Each swing releases two homing star bolts
+			'''
+	}
+
+	AstraliteSentinelStaff: {
+		DisplayName: Astralite Sentinel Staff
+		Tooltip:
+			'''
+			Summons an Astral Sentinel to fight for you
+			The sentinel fires homing star bolts at nearby enemies
+			'''
+	}
+
+	MoonsilverHood: {
+		DisplayName: Moonsilver Hood
+		Tooltip: Increases melee/magic damage by 6%
+	}
+
+	MoonsilverCuirass: {
+		DisplayName: Moonsilver Cuirass
+		Tooltip: Increases critical strike chance by 4%
+	}
+
+	MoonsilverGreaves: {
+		DisplayName: Moonsilver Greaves
+		Tooltip: Increases movement speed by 7%
+	}
+
+	DawnShard: {
+		DisplayName: Dawn Shard
+		Tooltip: A sliver of morning light, solid and warm
+	}
+
+	MoonFang: {
+		DisplayName: Moon Fang
+		Tooltip: A cold fang that glows faintly in the dark
+	}
+
+	AuroraScale: {
+		DisplayName: Aurora Scale
+		Tooltip: A scale that ripples with northern lights
+	}
+
+	GuardianCore: {
+		DisplayName: Guardian Core
+		Tooltip: The glowing heart of the Dawnstone Guardian
+	}
+
+	DawnstoneHelm: {
+		DisplayName: Dawnstone Helm
+		Tooltip:
+			'''
+			Increases melee damage by 4%
+			Increases melee critical strike chance by 3%
+			Increases melee speed by 3%
+			'''
+	}
+
+	DawnstoneBreastplate: {
+		DisplayName: Dawnstone Breastplate
+		Tooltip: Increases critical strike chance by 3%
+	}
+
+	DawnstoneGreaves: {
+		DisplayName: Dawnstone Greaves
+		Tooltip: Increases movement speed by 6%
+	}
+
+	AuroraciteHood: {
+		DisplayName: Auroracite Hood
+		Tooltip:
+			'''
+			Increases summon damage by 12%
+			Increases maximum minions by 1
+			Increases maximum sentries by 1
+			'''
+	}
+
+	AuroraciteMail: {
+		DisplayName: Auroracite Mail
+		Tooltip: Increases all damage by 9%
+	}
+
+	AuroraciteBoots: {
+		DisplayName: Auroracite Boots
+		Tooltip:
+			'''
+			Increases movement speed by 14%
+			Increases all damage by 7%
+			'''
+	}
+
+	MoonsilverWispStaff: {
+		DisplayName: Moonsilver Wisp Staff
+		Tooltip:
+			'''
+			Summons a Moonsilver Wisp to fight for you
+			The wisp fires homing moon bolts
+			'''
+	}
+
+	AuroraciteFamiliarStaff: {
+		DisplayName: Auroracite Familiar Staff
+		Tooltip:
+			'''
+			Summons an Aurora Familiar to fight for you
+			The familiar fires two homing aurora bolts
+			'''
+	}
+
+	MoonsilverRepeater: {
+		DisplayName: Moonsilver Repeater
+		Tooltip: Every third shot also releases a homing moon bolt
+	}
+
+	AuroraciteLongbow: {
+		DisplayName: Auroracite Longbow
+		Tooltip:
+			'''
+			Converts Wooden Arrows into Frostburn Arrows
+			Every shot also releases a homing aurora bolt
+			'''
+	}
+
+	DawnstoneBand: {
+		DisplayName: Dawnstone Band
+		Tooltip:
+			'''
+			Increases life regeneration
+			Increases all damage by 6% during the day
+			'''
+	}
+
+	MoonsilverPendant: {
+		DisplayName: Moonsilver Pendant
+		Tooltip:
+			'''
+			Increases critical strike chance by 6%
+			Increases defense by 3 at night
+			'''
+	}
+
+	AuroraciteShield: {
+		DisplayName: Auroracite Shield
+		Tooltip:
+			'''
+			Reduces damage taken by 14% while below half health
+			Grants immunity to Chilled and Frostburn
+			'''
+	}
+
+	DawnlightDraught: {
+		DisplayName: Dawnlight Draught
+		Tooltip: Increases life regeneration and all damage by 5%
+	}
+
+	MoonsilverFlask: {
+		DisplayName: Moonsilver Flask
+		Tooltip: Increases critical strike chance by 8%
+	}
+
+	StarforgeAnvil: {
+		DisplayName: Starforge Anvil
+		Tooltip:
+			'''
+			Used to craft Auroracite and Guardian gear
+			Counts as an Anvil
+			'''
+	}
+
+	GuardianSunstone: {
+		DisplayName: Guardian Sunstone
+		Tooltip:
+			'''
+			Warm stone from the Dawnstone Guardian
+			Used to forge solar weapons and accessories
+			'''
+	}
+
+	SentinelPrism: {
+		DisplayName: Sentinel Prism
+		Tooltip:
+			'''
+			A frozen prism that never melts
+			Used to forge frost weapons and accessories
+			'''
+	}
+
+	WraithStardust: {
+		DisplayName: Wraith Stardust
+		Tooltip:
+			'''
+			Dust left by the Nova Wraith
+			Used to forge stellar weapons and accessories
+			'''
+	}
+
+	MeteorSplinter: {
+		DisplayName: Meteor Splinter
+		Tooltip:
+			'''
+			A splinter of a falling star
+			Used to forge celestial ranged equipment
+			'''
+	}
+
+	ShadeEssence: {
+		DisplayName: Shade Essence
+		Tooltip:
+			'''
+			The condensed darkness of the Umbral Shade
+			Used to forge shadow equipment
+			'''
+	}
+
+	DawnforgedMaul: {
+		DisplayName: Dawnforged Maul
+		Tooltip:
+			'''
+			Throws a rolling shockwave of fire
+			Sets enemies on fire
+			'''
+	}
+
+	FrostlightGlaive: {
+		DisplayName: Frostlight Glaive
+		Tooltip: Throws three chilling shards with every swing
+	}
+
+	NovaSeekerStaff: {
+		DisplayName: Nova Seeker Staff
+		Tooltip: Fires stars that seek out enemies
+	}
+
+	StarfallLongbow: {
+		DisplayName: Starfall Longbow
+		Tooltip: Arrows call down a falling star on impact
+	}
+
+	UmbralFang: {
+		DisplayName: Umbral Fang
+		Tooltip: Fast blade that throws crescents of shadowflame
+	}
+
+	SolarAegisRing: {
+		DisplayName: Solar Aegis Ring
+		Tooltip:
+			'''
+			Increases melee damage by 8%
+			Melee attacks set enemies on fire
+			'''
+	}
+
+	RimeguardCharm: {
+		DisplayName: Rimeguard Charm
+		Tooltip:
+			'''
+			Increases movement speed by 12%
+			Grants immunity to Chilled, Frozen and Frostburn
+			'''
+	}
+
+	NovaHeartCore: {
+		DisplayName: Nova Heart Core
+		Tooltip:
+			'''
+			Increases maximum mana by 80
+			Increases magic damage by 10% and magic critical chance by 6%
+			'''
+	}
+
+	CelestialQuiver: {
+		DisplayName: Celestial Quiver
+		Tooltip:
+			'''
+			Increases ranged damage by 10% and ranged critical chance by 8%
+			Arrows deal 10% more damage
+			'''
+	}
+
+	ShadeCloak: {
+		DisplayName: Shade Cloak
+		Tooltip:
+			'''
+			Grants a chance to dodge attacks
+			Increases movement speed by 12% and critical chance by 8%
+			'''
+	}
+
+	DawnstoneIdol: {
+		DisplayName: Dawnstone Idol
+		Tooltip:
+			'''
+			Summons the Dawnstone Guardian
+			Can only be used during the day in Hardmode
+			'''
+	}
+
+	StellarGolemRelic: {
+		DisplayName: Stellar Golem Relic
+		Tooltip: A golden likeness of the Stellar Golem
+	}
+
+	AscendantRelic: {
+		DisplayName: Ascendant Relic
+		Tooltip: A golden likeness of the Ascendant
+	}
+
+	DawnstoneGuardianRelic: {
+		DisplayName: Dawnstone Guardian Relic
+		Tooltip: A golden likeness of the Dawnstone Guardian
+	}
+
+	UmbraliteCowl: {
+		DisplayName: Umbralite Cowl
+		Tooltip:
+			'''
+			Increases melee/magic damage by 14%
+			Increases maximum mana by 60
+			'''
+	}
+
+	UmbralitePlate: {
+		DisplayName: Umbralite Plate
+		Tooltip: Increases critical strike chance by 9%
+	}
+
+	UmbraliteGreaves: {
+		DisplayName: Umbralite Greaves
+		Tooltip: Increases movement speed by 16%
+	}
+
+	AuroracitePrism: {
+		DisplayName: Auroracite Prism
+		Tooltip:
+			'''
+			Increases melee/magic critical strike chance by 8%
+			Increases maximum mana by 48 and mana regeneration
+			'''
+	}
+
+	AstraliteEmblem: {
+		DisplayName: Astralite Emblem
+		Tooltip:
+			'''
+			Increases melee/magic damage by 8%
+			Increases melee/magic critical strike chance by 4%
+			Critical hits release a homing star (0.75 second cooldown)
+			'''
+	}
+
+	DawnstoneSpellhat: {
+		DisplayName: Dawnstone Spellhat
+		Tooltip:
+			'''
+			Increases magic damage by 4%
+			Increases magic critical strike chance by 3%
+			Increases maximum mana by 20
+			Reduces mana usage by 5%
+			'''
+	}
+
+	DawnstoneVisor: {
+		DisplayName: Dawnstone Visor
+		Tooltip:
+			'''
+			Increases ranged damage by 4%
+			Increases ranged critical strike chance by 3%
+			20% chance not to consume ammo
+			'''
+	}
+
+	DawnstoneHornedMask: {
+		DisplayName: Dawnstone Horned Mask
+		Tooltip:
+			'''
+			Increases summon damage by 4%
+			Increases maximum minions by 1
+			'''
+	}
+
+	DawnstoneArmet: {
+		DisplayName: Dawnstone Armet
+		Tooltip:
+			'''
+			Increases melee/magic damage by 4%
+			Increases melee/magic critical strike chance by 3%
+			Increases maximum mana by 20
+			'''
+	}
+
+	SolariteSpellhat: {
+		DisplayName: Solarite Spellhat
+		Tooltip:
+			'''
+			Increases magic damage by 9%
+			Increases magic critical strike chance by 6%
+			Increases maximum mana by 30
+			Reduces mana usage by 11%
+			'''
+	}
+
+	SolariteVisor: {
+		DisplayName: Solarite Visor
+		Tooltip:
+			'''
+			Increases ranged damage by 9%
+			Increases ranged critical strike chance by 6%
+			20% chance not to consume ammo
+			'''
+	}
+
+	SolariteHornedMask: {
+		DisplayName: Solarite Horned Mask
+		Tooltip:
+			'''
+			Increases summon damage by 9%
+			Increases maximum minions by 1
+			Increases maximum sentries by 1
+			'''
+	}
+
+	SolariteArmet: {
+		DisplayName: Solarite Armet
+		Tooltip:
+			'''
+			Increases melee/magic damage by 9%
+			Increases melee/magic critical strike chance by 6%
+			Increases maximum mana by 30
+			'''
+	}
+
+	MoonsilverGreathelm: {
+		DisplayName: Moonsilver Greathelm
+		Tooltip:
+			'''
+			Increases melee damage by 6%
+			Increases melee critical strike chance by 4%
+			Increases melee speed by 4%
+			'''
+	}
+
+	MoonsilverSpellhat: {
+		DisplayName: Moonsilver Spellhat
+		Tooltip:
+			'''
+			Increases magic damage by 6%
+			Increases magic critical strike chance by 4%
+			Increases maximum mana by 30
+			Reduces mana usage by 7%
+			'''
+	}
+
+	MoonsilverVisor: {
+		DisplayName: Moonsilver Visor
+		Tooltip:
+			'''
+			Increases ranged damage by 6%
+			Increases ranged critical strike chance by 4%
+			20% chance not to consume ammo
+			'''
+	}
+
+	MoonsilverHornedMask: {
+		DisplayName: Moonsilver Horned Mask
+		Tooltip:
+			'''
+			Increases summon damage by 6%
+			Increases maximum minions by 1
+			Increases maximum sentries by 1
+			'''
+	}
+
+	StarfallGreathelm: {
+		DisplayName: Starfall Greathelm
+		Tooltip:
+			'''
+			Increases melee damage by 5%
+			Increases melee critical strike chance by 4%
+			Increases melee speed by 4%
+			'''
+	}
+
+	StarfallSpellhat: {
+		DisplayName: Starfall Spellhat
+		Tooltip:
+			'''
+			Increases magic damage by 5%
+			Increases magic critical strike chance by 4%
+			Increases maximum mana by 30
+			Reduces mana usage by 7%
+			'''
+	}
+
+	StarfallVisor: {
+		DisplayName: Starfall Visor
+		Tooltip:
+			'''
+			Increases ranged damage by 5%
+			Increases ranged critical strike chance by 4%
+			20% chance not to consume ammo
+			'''
+	}
+
+	StarfallHornedMask: {
+		DisplayName: Starfall Horned Mask
+		Tooltip:
+			'''
+			Increases summon damage by 5%
+			Increases maximum minions by 1
+			Increases maximum sentries by 1
+			'''
+	}
+
+	AuroraciteGreathelm: {
+		DisplayName: Auroracite Greathelm
+		Tooltip:
+			'''
+			Increases melee damage by 12%
+			Increases melee critical strike chance by 8%
+			Increases melee speed by 9%
+			'''
+	}
+
+	AuroraciteSpellhat: {
+		DisplayName: Auroracite Spellhat
+		Tooltip:
+			'''
+			Increases magic damage by 12%
+			Increases magic critical strike chance by 8%
+			Increases maximum mana by 64
+			Reduces mana usage by 14%
+			'''
+	}
+
+	AuroraciteVisor: {
+		DisplayName: Auroracite Visor
+		Tooltip:
+			'''
+			Increases ranged damage by 12%
+			Increases ranged critical strike chance by 8%
+			20% chance not to consume ammo
+			'''
+	}
+
+	AuroraciteArmet: {
+		DisplayName: Auroracite Armet
+		Tooltip:
+			'''
+			Increases melee/magic damage by 12%
+			Increases melee/magic critical strike chance by 8%
+			Increases maximum mana by 64
+			'''
+	}
+
+	CometGreathelm: {
+		DisplayName: Comet Greathelm
+		Tooltip:
+			'''
+			Increases melee damage by 8%
+			Increases melee critical strike chance by 5%
+			Increases melee speed by 6%
+			'''
+	}
+
+	CometSpellhat: {
+		DisplayName: Comet Spellhat
+		Tooltip:
+			'''
+			Increases magic damage by 8%
+			Increases magic critical strike chance by 5%
+			Increases maximum mana by 40
+			Reduces mana usage by 9%
+			'''
+	}
+
+	CometVisor: {
+		DisplayName: Comet Visor
+		Tooltip:
+			'''
+			Increases ranged damage by 8%
+			Increases ranged critical strike chance by 5%
+			25% chance not to consume ammo
+			'''
+	}
+
+	CometHornedMask: {
+		DisplayName: Comet Horned Mask
+		Tooltip:
+			'''
+			Increases summon damage by 8%
+			Increases maximum minions by 1
+			Increases maximum sentries by 1
+			'''
+	}
+
+	UmbraliteGreathelm: {
+		DisplayName: Umbralite Greathelm
+		Tooltip:
+			'''
+			Increases melee damage by 16%
+			Increases melee critical strike chance by 9%
+			Increases melee speed by 11%
+			'''
+	}
+
+	UmbraliteSpellhat: {
+		DisplayName: Umbralite Spellhat
+		Tooltip:
+			'''
+			Increases magic damage by 16%
+			Increases magic critical strike chance by 9%
+			Increases maximum mana by 75
+			Reduces mana usage by 16%
+			'''
+	}
+
+	UmbraliteVisor: {
+		DisplayName: Umbralite Visor
+		Tooltip:
+			'''
+			Increases ranged damage by 16%
+			Increases ranged critical strike chance by 9%
+			25% chance not to consume ammo
+			'''
+	}
+
+	UmbraliteHornedMask: {
+		DisplayName: Umbralite Horned Mask
+		Tooltip:
+			'''
+			Increases summon damage by 16%
+			Increases maximum minions by 1
+			Increases maximum sentries by 1
+			'''
+	}
+
+	DuskSigil: {
+		DisplayName: Duskblade Sigil
+		Tooltip:
+			'''
+			Summons the Duskblade Knight
+			Can only be used at night after all three mechanical bosses are defeated
+			'''
+	}
+
+	DuskbladeTreasureBag: {
+		DisplayName: Treasure Bag (Duskblade Knight)
+		Tooltip: "{$CommonItemTooltip.RightClickToOpen}"
+	}
+
+	DuskbladeCrest: {
+		DisplayName: Duskblade Crest
+		Tooltip:
+			'''
+			Increases damage by 8%
+			Increases critical strike chance by 6%
+			Reduces damage taken by 10% while below half health
+			'''
+	}
+
+	TwilightTwinblades: {
+		DisplayName: Twilight Twinblades
+		Tooltip:
+			'''
+			Benefits from both melee and magic bonuses
+			Hits build Celestial Energy
+			Swings alternate between physical and magical
+			Magical swings use 5 mana and release a piercing Hybrid Wave
+			'''
+	}
+
+	ShardburstCutlass: {
+		DisplayName: Shardburst Cutlass
+		Tooltip:
+			'''
+			Benefits from both melee and magic bonuses
+			Hits build Celestial Energy
+			Every third hit shatters crystal energy into a magical explosion
+			'''
+	}
+
+	AstralitePhaseSaber: {
+		DisplayName: Astralite Phase Saber
+		Tooltip:
+			'''
+			Benefits from both melee and magic bonuses
+			Hits build Celestial Energy
+			Right click to cast a Starlance of three homing stars for 12 mana
+			Spends 30 Celestial Energy to add a large piercing Hybrid Wave to the cast
+			'''
+	}
+
+	ResonanceBand: {
+		DisplayName: Resonance Band
+		Tooltip:
+			'''
+			Increases melee/magic damage by 4%
+			Increases Celestial Energy gained by 25%
+			'''
+	}
+
+	DuelistsSigil: {
+		DisplayName: Duelist's Sigil
+		Tooltip:
+			'''
+			Increases melee/magic critical strike chance by 4%
+			Alternating physical and magical hits within 1.5 seconds grant bonus Celestial Energy
+			'''
+	}
+
+	StarwardenGauntlet: {
+		DisplayName: Starwarden Gauntlet
+		Tooltip:
+			'''
+			Increases melee/magic knockback by 15%
+			Increases defense by 5 while an enemy is within 8 tiles
+			Physical hits restore 4 mana (0.5 second cooldown)
+			'''
+	}
+
+	AstralConduit: {
+		DisplayName: Astral Conduit
+		Tooltip:
+			'''
+			Increases melee/magic damage by 6%
+			Increases Celestial Energy gained by 40% and slows its decay
+			Celestial Surge lasts 3 seconds longer
+			Cannot be worn with the Resonance Band
+			'''
+	}
+
+	StellarRhythmCharm: {
+		DisplayName: Stellar Rhythm Charm
+		Tooltip:
+			'''
+			Alternating physical and magical hits build Rhythm, up to 5 stacks
+			Each stack increases melee/magic damage by 3% for 3 seconds
+			'''
+	}
+
+	MoonsilverArcSaber: {
+		DisplayName: Moonsilver Arc Saber
+		Tooltip:
+			'''
+			Benefits from both melee and magic bonuses
+			Hits build Celestial Energy
+			Hits release a lunar echo that leaps to the nearest other enemy
+			'''
+	}
+
+	MeteorbreakerMaul: {
+		DisplayName: Meteorbreaker Maul
+		Tooltip:
+			'''
+			Benefits from both melee and magic bonuses
+			Heavy hits build double Celestial Energy
+			Critical hits detonate a small meteor burst
+			'''
+	}
+
+	StarweaverGladius: {
+		DisplayName: Starweaver Gladius
+		Tooltip:
+			'''
+			Benefits from both melee and magic bonuses
+			Fast hits build less Celestial Energy
+			Every third swing releases three Hybrid Waves for 6 mana
+			'''
+	}
+
+	AuroracitePrismGlaive: {
+		DisplayName: Auroracite Prism Glaive
+		Tooltip:
+			'''
+			Benefits from both melee and magic bonuses
+			Hits build Celestial Energy
+			Each swing releases Hybrid Waves
+			Consecutive hits increase the number of waves, up to 3
+			'''
+	}
+
+	UmbraliteEclipseEdge: {
+		DisplayName: Umbralite Eclipse Edge
+		Tooltip:
+			'''
+			Benefits from both melee and magic bonuses
+			Hits build 20% more Celestial Energy
+			Right click to spend 20 Celestial Energy on a Phase Dash toward the cursor
+			Energy bursts along the dash path
+			'''
+	}
+
+	CelestialSurgeblade: {
+		DisplayName: Celestial Surgeblade
+		Tooltip:
+			'''
+			Benefits from both melee and magic bonuses
+			Hits build 30% more Celestial Energy
+			During Celestial Surge, each swing releases three homing stars
+			'''
+	}
+
+	LunarWhetstone: {
+		DisplayName: Lunar Whetstone
+		Tooltip: Celestial Surge bursts deal 50% more damage
+	}
+
+	StarstepAnklet: {
+		DisplayName: Starstep Anklet
+		Tooltip: Melee/magic hits grant increased movement speed for 3 seconds
+	}
+
+	AegisOfGlimmer: {
+		DisplayName: Aegis of Glimmer
+		Tooltip:
+			'''
+			Increases defense by 4 while Celestial Energy is at 50 or more
+			Increases defense by 6 during Celestial Surge
+			'''
+	}
+
+	AstralOverflowPrism: {
+		DisplayName: Astral Overflow Prism
+		Tooltip: When Celestial Surge ends, Celestial Energy is restored to at least 40
+	}
+
+	EclipseResolveSash: {
+		DisplayName: Eclipse Resolve Sash
+		Tooltip:
+			'''
+			While a boss is alive, Celestial Energy gain is increased by 25%
+			While a boss is alive, melee/magic damage is increased by 5%
+			'''
+	}
+
+	TwinAspectLocket: {
+		DisplayName: Twin Aspect Locket
+		Tooltip:
+			'''
+			Increases maximum mana by 40
+			Reduces mana cost of melee/magic abilities by 20%
+			'''
+	}
+
+	StargazersTonic: {
+		DisplayName: Stargazer's Tonic
+		Tooltip:
+			'''
+			Increases Celestial Energy gained by 30%
+			Increases melee/magic critical strike chance by 3%
+			'''
+	}
+}
+
+Projectiles: {
+	HybridWaveProjectile.DisplayName: Hybrid Wave
+	CelestialBurstProjectile.DisplayName: Celestial Burst
+	DuskSlashProjectile.DisplayName: Shadow Slash
+	EclipseBoltProjectile.DisplayName: Eclipse Bolt
+	VoidfallProjectile.DisplayName: Voidfall Strike
+	SunflareBoltProjectile.DisplayName: Sunflare Bolt
+	SunflareStaffBolt.DisplayName: Sunflare
+	SolarWaveProjectile.DisplayName: Solar Wave
+	StellarShardProjectile.DisplayName: Stellar Shard
+	StellarOrbProjectile.DisplayName: Stellar Orb
+	StellarShockwaveProjectile.DisplayName: Stellar Shockwave
+	StellarBeamProjectile.DisplayName: Stellar Beam
+	CoreOrbProjectile.DisplayName: Core Orb
+	StellarChakramProjectile.DisplayName: Stellar Chakram
+	StarfallFlailProjectile.DisplayName: Starfall Flail
+	CelestiteShardProjectile.DisplayName: Celestite Shard
+	AscendantSlashProjectile.DisplayName: Astral Slash
+	AscendantBladeProjectile.DisplayName: Crystalline Blade
+	AscendantBlastProjectile.DisplayName: Celestial Blast
+	AscendantEternityProjectile.DisplayName: End of Eternity
+	AstralVerdictSlashProjectile.DisplayName: Celestial Slash
+	StarlingProjectile.DisplayName: Starling
+	CometEmberProjectile.DisplayName: Comet Ember
+	CelestiteBoltProjectile.DisplayName: Celestite Bolt
+	CelestiteYoyoProjectile.DisplayName: Celestite Yoyo
+	StarfallStarProjectile.DisplayName: Starfall Star
+	StarfallLanceProjectile.DisplayName: Starfall Lance
+	CometProjectile.DisplayName: Comet
+	CometChargeProjectile.DisplayName: Comet Charge
+	StellarCrystalSpikeProjectile.DisplayName: Stellar Crystal Spike Projectile
+	OreBoltProjectile.DisplayName: Celestial Bolt
+	AstralSentinelProjectile.DisplayName: Astral Sentinel
+	MobBoltProjectile.DisplayName: Celestial Bolt
+	SolarOrbProjectile.DisplayName: Solar Orb
+	GuardianShockwaveProjectile.DisplayName: Solar Shockwave
+	SolarBlastProjectile.DisplayName: Solar Blast
+	SolarBeamProjectile.DisplayName: Dawn Beam
+	IceShardProjectile.DisplayName: Ice Shard
+	FrostBlastProjectile.DisplayName: Frost Blast
+	IceSpikeProjectile.DisplayName: Ice Spike
+	FrostBeamProjectile.DisplayName: Frost Beam
+	NovaOrbProjectile.DisplayName: Nova Orb
+	NovaBlastProjectile.DisplayName: Nova Blast
+	NovaBeamProjectile.DisplayName: Stellar Beam
+	CelestialArrowProjectile.DisplayName: Celestial Arrow
+	MeteorArrowProjectile.DisplayName: Meteor Arrow
+	ExplosiveArrowProjectile.DisplayName: Explosive Arrow
+	StarfallBlastProjectile.DisplayName: Starfall Blast
+	ShadeBoltProjectile.DisplayName: Shade Bolt
+	DarknessBlastProjectile.DisplayName: Darkness Blast
+	ShadeCloneProjectile.DisplayName: Shadow Clone
+	SolarMaulWaveProjectile.DisplayName: Solar Shockwave
+	RimeShardProjectile.DisplayName: Rime Shard
+	NovaSeekerProjectile.DisplayName: Nova Seeker
+	StarfallArrowProjectile.DisplayName: Starfall Arrow
+	UmbralSlashProjectile.DisplayName: Umbral Slash
+	MoonsilverWispProjectile.DisplayName: Moonsilver Wisp
+	AuroraFamiliarProjectile.DisplayName: Aurora Familiar
+}
+
+DamageClasses.MeleeMagicDamageClass.DisplayName: melee/magic damage
+
+Buffs: {
+	StargazersTonicBuff: {
+		DisplayName: Stargazer's Tonic
+		Description: Increased Celestial Energy gain and melee/magic critical strike chance
+	}
+
+	CelestialSurgeBuff: {
+		DisplayName: Celestial Surge
+		Description: Increased melee/magic damage and attack speed, reduced mana cost
+	}
+
+	StarlightElixirBuff: {
+		DisplayName: Starlight
+		Description: Increased melee/magic damage, defense and mana regeneration
+	}
+
+	StarlingBuff: {
+		DisplayName: Starling
+		Description: A tiny star is following you
+	}
+
+	MeteorShellBuff: {
+		DisplayName: Meteor Shell
+		Description: Your armor is hardened by the impact, increasing defense by 12
+	}
+
+	CometCooldownBuff: {
+		DisplayName: Comet Recharge
+		Description: The sword is recharging its giant meteor
+	}
+
+	AstralSentinelBuff: {
+		DisplayName: Astral Sentinel
+		Description: The Astral Sentinel will fight for you
+	}
+
+	MoonsilverWispBuff: {
+		DisplayName: Moonsilver Wisp
+		Description: The Moonsilver Wisp will fight for you
+	}
+
+	AuroraFamiliarBuff: {
+		DisplayName: Aurora Familiar
+		Description: The Aurora Familiar will fight for you
+	}
+
+	DawnlightBuff: {
+		DisplayName: Dawnlight
+		Description: Increased life regeneration and all damage
+	}
+
+	MoonFlaskBuff: {
+		DisplayName: Moon Flask
+		Description: Increased critical strike chance
+	}
+}
+
+SetBonus: {
+	Solarite:
+		'''
+		Immunity to On Fire, +18% {0} speed, +9% {0} damage
+		Taking damage releases a Sunburst of 6 flares (8 second cooldown)
+		'''
+	Starfall:
+		'''
+		Increases defense by 4
+		Every 5th {0} hit calls two falling stars onto the target
+		'''
+	Comet:
+		'''
+		Increases defense by 6
+		Taking damage unleashes a Meteor Burst and grants Meteor Shell (+12 defense for 5 seconds)
+		Meteor Burst has a 10 second cooldown
+		'''
+	Moonsilver:
+		'''
+		Increases defense by 3
+		Increases {0} damage by 10% at night
+		'''
+	Umbralite:
+		'''
+		Increases defense by 6
+		Hits with {0} attacks have a 25% chance to inflict Shadowflame
+		Increases {0} damage by 16% while below half health
+		'''
+	Dawnstone:
+		'''
+		Increases defense by 2
+		During the day: increases all damage by 6% and life regeneration
+		'''
+	Auroracite:
+		'''
+		Increases defense by 5
+		Increases {0} damage by 17%
+		'''
+
+	AuroraciteExtra: {
+		Melee: Increases melee speed by 17%
+		Mage: Reduces mana usage by 17%
+		Ranger: 20% chance not to consume ammo
+		Summoner: Increases maximum sentries by 1
+		Hybrid: Increases melee/magic critical strike chance by 8%
+	}
+
+	Role: {
+		Melee: melee
+		Mage: magic
+		Ranger: ranged
+		Summoner: summon
+		Hybrid: melee/magic
+	}
+}
+
+Common: {
+	CelestialSurge: Celestial Surge!
+	MiniBossDefeated: "[c/ff0000:> {0} has been defeated!]"
+	CoreStaffMana: Each shot uses {0} mana
+	ScepterMana: Each shot uses {0} mana
+	CelestiteMessage: Stars have fallen from the heavens! Celestite now glimmers in the earth.
+	CometRain: Comet Rain!
+	StarfallCall: Starfall!
+	MeteorBurst: Meteor Burst!
+	DuskbladeIntro1: The air turns cold. The sky bleeds into dusk...
+	DuskbladeIntro2: Something ancient answers the sigil.
+	DuskbladeIntro3: The Duskblade Knight draws his blade!
+	DuskbladePhase2: Eclipse Ascension! The knight's armor cracks and shadows pour out!
+	DuskbladeDefeated: The Duskblade Knight crumbles into dusk.
+	DuskbladeTitle: DUSKBLADE KNIGHT
+	DuskbladeSubtitle: Herald of the Eclipse
+	PostGolemDrop: After the Stellar Golem has been defeated
+	StarMana: Each star uses {0} mana
+	CometMana: Each comet uses {0} mana
+	BigCometMana: Giant meteor uses {0} mana
+	BigCometCooldown: Giant meteor cooldown: {0} seconds
+	GenEarlyOres: Planting Dawnstone and Moonsilver
+	EarlyOresMessage: Warm stone and pale silver have surfaced in the earth.
+	AuroraciteMessage: The mechanical terror fades and light ripples through ice and stone. Auroracite has formed!
+	SolariteMessage: The sun-scorched stone stirs. Solarite has risen in the caves!
+	UmbraliteMessage: All three machines are silent. The depths grow dark, and Umbralite stirs above the underworld!
+	AstraliteMessage: A new star has fallen. Astralite glimmers in the sky and the deep.
+	StarfallNightStart: The stars are falling tonight!
+	StarfallNightEnd: The starfall fades with the dawn.
+	StarfallNightDrop: Drops during a Starfall Night
+	DropAfterEvilBoss: Drops after defeating the Eater of Worlds or Brain of Cthulhu
+}
+
+Configs: {
+	CelestialArsenalConfig: {
+		DisplayName: Celestial Arsenal
+
+		ChargeTimeSeconds: {
+			Label: Charge time (seconds)
+			Tooltip: How long right click must be held to charge the giant meteor
+		}
+
+		BigCometDamageMultiplier: {
+			Label: Giant meteor damage multiplier
+			Tooltip: Giant meteor damage compared to the sword's normal damage
+		}
+
+		ExplosionSize: {
+			Label: Giant meteor explosion size
+			Tooltip: Width and height of the giant meteor explosion in pixels
+		}
+
+		CometManaCost: {
+			Label: Mana per comet
+			Tooltip: Mana used by each comet from left click. 0 means free
+		}
+
+		BigCometManaCost: {
+			Label: Mana per giant meteor
+			Tooltip: Mana used when the giant meteor is released. 0 means free
+		}
+
+		StarManaCost: {
+			Label: Mana per star
+			Tooltip: Mana used by each star from Starfall Blade and Starfall Lance. 0 means free
+		}
+
+		ScepterManaCost: {
+			Label: Mana per Celestite Scepter shot
+			Tooltip: Mana used by each shot of three crystal shards. 0 means free
+		}
+
+		CoreStaffManaCost: {
+			Label: Mana per Stellar Core Staff shot
+			Tooltip: Mana used by each core orb. 0 means free
+		}
+
+		RightClickCooldownSeconds: {
+			Label: Giant meteor cooldown (seconds)
+			Tooltip: Cooldown after a giant meteor is released. 0 means no cooldown
+		}
+
+		HumanoidLife: {
+			Label: Ascendant Life
+			Tooltip: ""
+		}
+
+		AscendantFirstEncounterSurvival: {
+			Label: Ascendant first encounter is a survival event
+			Tooltip: The first time it is summoned in a world, the Ascendant withdraws after about 105 seconds and cannot be killed. Turn off to make it killable right away
+		}
+	}
+
+	CelestialArsenalClientConfig: {
+		DisplayName: Celestial Arsenal (Client)
+
+		ScreenShake: {
+			Label: Screen shake
+			Tooltip: Turn off to remove all screen shake from this mod
+		}
+
+		ScreenShakeIntensity: {
+			Label: Screen shake intensity
+			Tooltip: Lower this to make the shake weaker
+		}
+
+		UseCelestialBossBar: {
+			Label: Celestial boss bar
+			Tooltip: Use the Celestial Arsenal boss health bar for every boss, including vanilla bosses. Turn off to use the default bar
+		}
+
+		ShowBossBarName: {
+			Label: Show boss name on the bar
+			Tooltip: Displays the boss name above the Celestial boss bar
+		}
+
+		ShowEnergyBar: {
+			Label: Celestial Energy bar
+			Tooltip: Shows the Celestial Energy bar above the player while using melee/magic equipment
+		}
+	}
+}
+
+Messages: {
+	NightEnded: The night has ended...
+	StarsUnbound: The stars are unbound.
+	AscendantTitle: STELLAR GOLEM: ASCENDANT
+	AscendantRises: The shell of the Stellar Golem cracks... something greater rises from it.
+	NeverMeantToWitness: You were never meant to witness this.
+	AscendantWithdrawing: The Ascendant tears open a rift in the dawn...
+	AscendantFinalStage: The Ascendant burns away its last restraint!
+	AscendantWithdrew: The Ascendant leaves through the rift. You survived.
+}
+
+Conditions.AscendantKill: Dropped when Stellar Golem: Ascendant is defeated
+
+BossChecklist: {
+	DawnstoneGuardianSpawn: Use a Dawnstone Idol during the day in Hardmode (Early Hardmode mini-boss).
+	FrostlightSentinelSpawn: Appears in the Snow biome after the first mechanical boss has been defeated (Mid Hardmode mini-boss).
+	NovaWraithSpawn: Appears in the sky or on the surface at night after the first mechanical boss has been defeated (Mid Hardmode mini-boss).
+	StarfallArcherSpawn: Appears on the surface at night after two mechanical bosses have been defeated (Mid-Late Hardmode mini-boss).
+	UmbralShadeSpawn: Appears underground or at night after all three mechanical bosses have been defeated (Late Hardmode mini-boss).
+	StellarGolemSpawn: Use a Starforged Beacon at night.
+	DuskbladeKnightSpawn: Use a Duskblade Sigil at night after defeating all three mechanical bosses.
+	AscendantSpawn: If the Stellar Golem is still alive when dawn breaks, it cracks open and something far worse takes its place. After Moon Lord it can be summoned with an Ascendant Sigil.
+}
